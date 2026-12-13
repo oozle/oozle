@@ -10,7 +10,6 @@
   <a href="https://sunsetiq.com"><img src="https://img.shields.io/badge/SunsetIQ-independent_studio-f2b45a?style=flat-square&labelColor=100c0a" alt="SunsetIQ, an independent software studio"></a>
   <a href="https://leaf.sunsetiq.com"><img src="https://img.shields.io/badge/Leaf-native_macOS-2f7d4f?style=flat-square&labelColor=100c0a" alt="Leaf for macOS"></a>
   <a href="https://curbside.sunsetiq.com"><img src="https://img.shields.io/badge/Curbside-NYC-2f7d4f?style=flat-square&labelColor=100c0a" alt="Curbside for New York City"></a>
-  <img src="https://img.shields.io/badge/made_in-California-6f6458?style=flat-square&labelColor=100c0a" alt="Made in California">
 </p>
 
 <p align="center">
