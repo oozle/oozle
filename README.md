@@ -1,5 +1,3 @@
-# Oz
+[Leaf](https://leaf.sunsetiq.com) — a quiet, native Markdown reader for macOS.
 
-I build quiet software at [SunsetIQ](https://www.sunsetiq.com).
-
-Currently: [Leaf](https://leaf.sunsetiq.com), a native Markdown reader for macOS.
+Built at [SunsetIQ](https://www.sunsetiq.com).
